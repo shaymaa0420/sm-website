@@ -3,3 +3,5 @@ This is my first personal website! It has a pink and teal theme, and features 3 
 To get to these pages, you can use the menu on the left side of the screen. To get to the Home page, click "Home", to get to the About Me page, click "About Me", and to get to the Projects page, click "Projects". 
 
 To make this website, I used HTML and CSS.
+
+DEMO LINK: https://shaymaampersonalweb.netlify.app/index.html
